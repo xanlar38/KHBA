@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KHBA — спортивная и классическая одежда</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <img class="logo" src="assets/logo.svg" alt="Логотип KHBA" />
+      <nav class="nav">
+        <a href="#collections">Коллекции</a>
+        <a href="#about">О бренде</a>
+        <a href="#lookbook">Лукбук</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="nav-button" type="button">Каталог</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">KHBA / minimal studio</p>
+          <h1>Спортивная и классическая одежда в одной эстетике.</h1>
+          <p class="lead">
+            Чистые линии, продуманные материалы и баланс функциональности. KHBA
+            создаёт гардероб для движения и уверенного стиля.
+          </p>
+          <div class="hero-actions">
+            <button class="primary" type="button">Смотреть коллекцию</button>
+            <button class="ghost" type="button">Прайс-лист</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div>
+            <span>Новая линия 2024</span>
+            <h2>Core Motion</h2>
+          </div>
+          <p>Лёгкие ткани и лаконичный крой для тренировок и города.</p>
+          <div class="card-footer">
+            <span>Премиум хлопок • 100%</span>
+            <button type="button">Смотреть</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Коллекции</h2>
+          <p>Два направления — спорт и классика, объединённые минимализмом.</p>
+        </div>
+        <div class="grid">
+          <article class="collection-card">
+            <h3>Sport Line</h3>
+            <p>Базовые цвета, дышащие ткани, динамичные силуэты.</p>
+            <ul>
+              <li>Тренировочные комплекты</li>
+              <li>Трикотаж и худи</li>
+              <li>Техничные куртки</li>
+            </ul>
+          </article>
+          <article class="collection-card">
+            <h3>Classic Line</h3>
+            <p>Архитектурный крой и современные материалы для делового дня.</p>
+            <ul>
+              <li>Костюмы и жакеты</li>
+              <li>Лаконичные рубашки</li>
+              <li>Трансформируемые пальто</li>
+            </ul>
+          </article>
+          <article class="collection-card">
+            <h3>Essentials</h3>
+            <p>Базовые вещи, которые легко комбинировать в любом стиле.</p>
+            <ul>
+              <li>Футболки и поло</li>
+              <li>Топы и лонгсливы</li>
+              <li>Минималистичные аксессуары</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section muted">
+      <div class="container about-grid">
+        <div>
+          <h2>Философия KHBA</h2>
+          <p>
+            Мы соединяем строгую эстетику классической моды и свободу спортивного
+            движения. Каждая вещь рассчитана на активный ритм, оставаясь элегантной
+            и функциональной.
+          </p>
+        </div>
+        <div class="stats">
+          <div>
+            <strong>12</strong>
+            <span>материалов премиум-класса</span>
+          </div>
+          <div>
+            <strong>03</strong>
+            <span>капсульные коллекции в год</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>контроль качества</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lookbook" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Лукбук</h2>
+          <p>Минимальные образы для города, студии и путешествий.</p>
+        </div>
+        <div class="lookbook">
+          <div class="lookbook-item">
+            <span>Sport / Urban</span>
+            <h3>Свободный костюм + технический плащ</h3>
+          </div>
+          <div class="lookbook-item">
+            <span>Classic / Office</span>
+            <h3>Костюм oversize + мягкий трикотаж</h3>
+          </div>
+          <div class="lookbook-item">
+            <span>Everyday</span>
+            <h3>Поло + брюки с идеальной посадкой</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section newsletter" id="contacts">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>Получайте новости KHBA</h2>
+          <p>Первыми узнавайте о релизах, дропах и закрытых продажах.</p>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Ваш email" aria-label="Ваш email" />
+          <button type="submit">Подписаться</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img class="logo small" src="assets/logo.svg" alt="Логотип KHBA" />
+      <p>KHBA © 2024. Спортивная и классическая одежда в минималистичном стиле.</p>
+      <div class="footer-links">
+        <a href="mailto:studio@khba.com">studio@khba.com</a>
+        <a href="tel:+79990000000">+7 (999) 000-00-00</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
